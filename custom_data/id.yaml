@@ -1,0 +1,5 @@
+train: C:/Users/USER/Downloads/ID_Card_Detection/ID_Card_Detection/IDCard/custom_data/images/train
+val: C:/Users/USER/Downloads/ID_Card_Detection/ID_Card_Detection/IDCard/custom_data/images/val
+
+nc: 1
+names: ['ID_card']
